@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Shyamal ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Music Control -->
+    <div class="music-control">
+        <button id="musicToggle" class="music-btn">
+            <span id="musicIcon">🎵</span>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Hi Shyamal...</h1>
+            <p class="fade-in-delay-1">This page exists because you make my world softer.</p>
+            <p class="fade-in-delay-2">Every word here is a whisper meant only for you.</p>
+            <button class="cta-btn fade-in-delay-3" onclick="scrollToMessages()">
+                Open Your Heart 💗
+            </button>
+        </div>
+        <div class="floating-hearts">
+            <span class="heart">❤️</span>
+            <span class="heart">💕</span>
+            <span class="heart">💖</span>
+            <span class="heart">💗</span>
+            <span class="heart">💝</span>
+        </div>
+    </section>
+
+    <!-- Message Generator Section -->
+    <section class="message-section" id="messages">
+        <div class="container">
+            <h2 class="section-title">Messages from Pratik's Heart</h2>
+            <p class="section-subtitle">Click whenever you need to feel loved</p>
+            
+            <div class="message-display">
+                <div class="message-image-container">
+                    <img id="messageImage" src="" alt="Romantic moment" class="message-image">
+                </div>
+                <div class="message-box">
+                    <p id="messageText" class="message-text">
+                        Click below to receive a message...
+                    </p>
+                </div>
+            </div>
+
+            <div class="message-buttons">
+                <button class="msg-btn" onclick="generateMessage('beautiful')">
+                    Tell me something beautiful ✨
+                </button>
+                <button class="msg-btn" onclick="generateMessage('feeling')">
+                    What does Pratik feel? 💭
+                </button>
+                <button class="msg-btn" onclick="generateMessage('random')">
+                    One more message 💌
+                </button>
+                <button class="msg-btn" onclick="generateMessage('comfort')">
+                    I need comfort 🤗
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Memories Section -->
+    <section class="memories-section" id="memories">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Moments</h2>
+            <p class="section-subtitle">Every memory with you is a treasure</p>
+            
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="images/photo1.jpg" alt="Our moment 1">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Your smile lights up my world</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo2.jpg" alt="Our moment 2">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">In your eyes, I find home</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo3.jpg" alt="Our moment 3">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Every moment with you is magic</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo4.jpg" alt="Our moment 4">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">You make ordinary days extraordinary</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo5.jpg" alt="Our moment 5">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Your smile brightens even my darkest days</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo6.jpg" alt="Our moment 6">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">In your grace, I find beauty</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo7.jpg" alt="Our moment 7">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Every hug with you feels like coming home</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo8.jpg" alt="Our moment 8">
+                    <div class="gallery-overlay">
+                        <p class="gallery-caption">Your happiness is my favorite view</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Notes Section -->
+    <section class="notes-section" id="notes">
+        <div class="container">
+            <h2 class="section-title">Notes I Want You to Keep</h2>
+            
+            <div class="notes-grid">
+                <div class="note-card">
+                    <div class="note-content">
+                        <p>You don't have to be perfect. You're already everything I need.</p>
+                        <span class="note-signature">— Pratik</span>
+                    </div>
+                </div>
+                
+                <div class="note-card">
+                    <div class="note-content">
+                        <p>On hard days, remember: I'm always here, even in the silence.</p>
+                        <span class="note-signature">— Pratik</span>
+                    </div>
+                </div>
+                
+                <div class="note-card">
+                    <div class="note-content">
+                        <p>Your happiness is my priority. Your peace is my mission.</p>
+                        <span class="note-signature">— Pratik</span>
+                    </div>
+                </div>
+                
+                <div class="note-card">
+                    <div class="note-content">
+                        <p>When you doubt yourself, look at this: You are deeply, truly loved.</p>
+                        <span class="note-signature">— Pratik</span>
+                    </div>
+                </div>
+
+                <div class="note-card">
+                    <div class="note-content">
+                        <p>Distance means nothing when someone means everything.</p>
+                        <span class="note-signature">— Pratik</span>
+                    </div>
+                </div>
+
+                <div class="note-card">
+                    <div class="note-content">
+                        <p>You are my calm in the chaos, my light in the dark.</p>
+                        <span class="note-signature">— Pratik</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ending Section -->
+    <section class="ending-section" id="ending">
+        <div class="ending-content">
+            <h2>Whenever you feel low...</h2>
+            <p>Open this again.</p>
+            <p class="ending-note">I built this for you because words in person never feel enough.</p>
+            <p class="ending-signature">Forever yours,<br>Pratik ❤️</p>
+        </div>
+        <div class="floating-stars">
+            <span class="star">✨</span>
+            <span class="star">⭐</span>
+            <span class="star">💫</span>
+            <span class="star">🌟</span>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
